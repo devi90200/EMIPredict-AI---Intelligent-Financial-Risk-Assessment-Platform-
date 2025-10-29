@@ -1,0 +1,6 @@
+,0
+rows,404800
+columns,27
+missing_values,"{'education': 2404, 'monthly_rent': 2426, 'credit_score': 2420, 'bank_balance': 2426, 'emergency_fund': 2351}"
+outlier_columns,"{'years_of_employment': '5.65% outliers', 'college_fees': '11.86% outliers', 'requested_amount': '6.39% outliers'}"
+range_issues,[]

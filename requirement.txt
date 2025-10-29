@@ -1,0 +1,12 @@
+Requirement/Dependencied used in my project
+
+pandas
+numpy
+scikit-learn
+xgboost
+imbalanced-learn
+matplotlib
+seaborn
+mlflow
+streamlit
+joblib
